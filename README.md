@@ -2,7 +2,7 @@
 
 This project implements an AI-powered chatbot that integrates with Signal messenger, allowing users to interact with various AI models (Gemini and Flux right now) through Signal messages.
 
-There is a successor project using a signal bot as an MCP (Model Context Protocol) Client here: [https://github.com/piebro/signal-mcp-client](https://github.com/piebro/signal-mcp-client).
+There is a successor project using a signal bot as an MCP (Model Context Protocol) Client available.
 
 ## Features
 
@@ -15,7 +15,7 @@ There is a successor project using a signal bot as an MCP (Model Context Protoco
 
 1. A dedicated phone number for the Signal bot
 2. A device to link the Signal app to the API
-3. [signal-cli-rest-api](https://github.com/bbernhard/signal-cli-rest-api) set up and running. Use the `json-rpc` for faster chat responses. The command could look like this:
+3. [signal-cli-rest-api] set up and running. Use the `json-rpc` for faster chat responses. The command could look like this:
    ```bash
    podman run -p 8080:8080 \
       -v $HOME/.local/share/signal-api:/home/.local/share/signal-cli \
@@ -26,7 +26,7 @@ There is a successor project using a signal bot as an MCP (Model Context Protoco
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/signal-ai-chat.git
+   git clone <repository-url>
    cd signal-ai-chat
    ```
 
@@ -85,7 +85,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## More Projects
 
-More generative art, statistics or other projects of me can be found here: [piebro.github.io](https://piebro.github.io?ref=github.com/piebro/signal-ai-chat-bot).
+More generative art, statistics or other projects are available.
 
 ## License
 
