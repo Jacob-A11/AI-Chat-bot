@@ -1,4 +1,4 @@
-# Signal AI Chat Bot
+# Signal AI Chat Bot.
 
 This project implements an AI-powered chatbot that integrates with Signal messenger, allowing users to interact with various AI models (Gemini and Flux right now) through Signal messages.
 
